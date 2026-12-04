@@ -43,7 +43,7 @@ Write-offs reduce specific weekly obligations without recording fake payments. E
 | Key security | Stored locally without encryption; sent only to Torn's API over HTTPS and excluded from settings backups. Other scripts on the same Torn origin can access localStorage. |
 | Access | Full Access, or a custom key permitting company/employees, relevant incoming user/log types, torn/items and torn/logtypes. No Torn account password is required. |
 
-Requests allow short bursts within budgets of 10 per 10 seconds and 60 per minute across cooperating tabs. Other tools and browsers share Torn's account quota. Rate-limit responses trigger a cooldown; invalid or disabled keys are removed from use.
+The tracker allows up to 20 requests per rolling 10 seconds and 80 requests per rolling minute across cooperating tabs. Other tools and browsers share Torn's account quota. Rate-limit responses trigger a cooldown; invalid or disabled keys are removed from use.
 
 [Torn API guidelines](https://www.torn.com/api.html) · [Full API-use disclosure](https://github.com/ShiftyFurball/Torncity-userscripts/blob/main/docs/API-USAGE.md) · [Source code](https://github.com/ShiftyFurball/Torncity-userscripts)
 
